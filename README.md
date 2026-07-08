@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Olá, eu sou Bruno Coelho
 
-<!--
-**BrunoCoelho-dev/BrunoCoelho-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔐 Cyber Security | Pentest | Linux | Python | C
 
-Here are some ideas to get you started:
+Sou estudante de Segurança da Informação e apaixonado por Cyber Security. Atualmente desenvolvo projetos práticos focados em Pentest, Linux, Redes e Programação para construir um portfólio sólido.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎯 Atualmente estudando
+
+- Pentest
+- Linux Internals
+- Binary Exploitation
+- Buffer Overflow
+- Redes de Computadores
+- Active Directory
+- Python para Segurança
+
+---
+
+## 🛠 Tecnologias
+
+- Python
+- C
+- Linux
+- Bash
+- Git
+- Nmap
+- Wireshark
+- GDB
+- Pwndbg
+
+---
+
+## 📌 Projetos em destaque
+
+- Dashboard SOC em tempo real
+- Sistema de Backup Automatizado
+- Laboratório de Buffer Overflow
+- Fundamentos Binários do Linux
+- Análise de Riscos em TI
+
+---
+
+## 📫 Contato
+
+- LinkedIn: *(adicione o link)*
+- Email: *(adicione seu email profissional)*
+
+---
+
+⭐ Sempre aprendendo, praticando e desenvolvendo novos projetos de Cyber Security.
