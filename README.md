@@ -34,17 +34,15 @@ Sou estudante de Segurança da Informação e apaixonado por Cyber Security. Atu
 
 ## 📌 Projetos em destaque
 
-- Dashboard SOC em tempo real
-- Sistema de Backup Automatizado
-- Laboratório de Buffer Overflow
-- Fundamentos Binários do Linux
-- Análise de Riscos em TI
+- [labs-pratica](https://github.com/BrunoCoelho-dev/labs-pratica) — Relatórios de laboratórios de pentest (DVWA, Active Directory e outros exercícios práticos)
+- [vt-hash-scanner](https://github.com/BrunoCoelho-dev/vt-hash-scanner)
+- [header-checker](https://github.com/BrunoCoelho-dev/header-checker)
 
 ---
 
 ## 📫 Contato
 
-- LinkedIn: *(adicione o link)*
+- LinkedIn: https://www.linkedin.com/in/brunocoelhomoraes/
 - Email: *(adicione seu email profissional)*
 
 ---
