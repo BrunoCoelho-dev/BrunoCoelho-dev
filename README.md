@@ -1,51 +1,61 @@
-# HashCheck v1 — como rodar
+# 👋 Olá, eu sou Bruno Coelho Moraes
 
-## O que é
-Primeira versão do app HashCheck, em Python. Calcula o hash de um arquivo, mostra na tela, consulta o VirusTotal (se tiver chave) e salva o histórico.
+## 🔐 Segurança Ofensiva | Pentest Web | Python | Linux | Redes
 
-## Arquivos
-- `hashcheck.py` — o programa
-- `historico.json` — criado sozinho na primeira verificação
+Documentando minha jornada em cibersegurança com projetos práticos, laboratórios e conteúdo educacional. Estudante de Sistemas de Informação, focado em pentest de aplicações web.
 
-## Como rodar
-```bash
-cd app-hashcheck
-python3 hashcheck.py arquivo.pdf
-```
+---
 
-Só o hash, sem consultar o VirusTotal:
-```bash
-python3 hashcheck.py arquivo.pdf
-```
+## 🎯 TryHackMe
 
-Com consulta no VirusTotal:
-```bash
-export VT_API_KEY="sua_chave_aqui"
-python3 hashcheck.py arquivo.pdf --virustotal
-```
+- **250 salas concluídas — Top 1%** | Rank **0xD Legend**
+- **5 learning paths concluídos:** Intro to Cyber Security, Pre Security, SOC Level 1, Jr Penetration Tester, Web Fundamentals
+- Perfil: https://tryhackme.com/p/R00tWalker
 
-Ver o histórico:
-```bash
-python3 hashcheck.py --historico
-```
+---
 
-## Precisa instalar algo?
-Só para a consulta no VirusTotal:
-```bash
-pip install requests
-```
-O cálculo do hash usa só a biblioteca padrão do Python (`hashlib`).
+## 🛠 Tecnologias
 
-## Teste seguro
-Teste com um arquivo comum, como um PDF ou uma foto. Não teste com malware real.
+- **Linguagens:** Python, C, SQL, Bash
+- **Segurança:** Burp Suite, Nmap, Wireshark, Metasploit, Hydra, SQLMap, Gobuster, John the Ripper
+- **Sistemas:** Kali Linux, Ubuntu, Windows
+- **Outros:** Git, Docker, OWASP Top 10, Análise de Vulnerabilidades
 
-## O que vem depois (versão 2)
-- Interface com botões (em vez de linha de comando)
-- Verificar vários arquivos de uma pasta de uma vez
-- Exportar o relatório
+---
 
-## Conceitos de lógica usados aqui
-- Funções: `calcular_hashes`, `consultar_virustotal`, `salvar_historico`
-- Condição: `if/elif/else` para decidir o status (limpo / suspeito / malicioso)
-- Repetição: `while True` lendo o arquivo em blocos de 64 KB
-- Arquivo JSON para guardar o histórico
+## 📌 Projetos em destaque
+
+- [HashCheck](https://github.com/BrunoCoelho-dev/hashcheck) — **Verificador de arquivos para Android (Python + Kivy).** Problema: saber se um arquivo é confiável antes de abrir. Solução: calcula MD5, SHA-1, SHA-256 e SHA-512 e consulta o VirusTotal sem enviar o arquivo. Em preparação para a Google Play Store.
+- [header-checker](https://github.com/BrunoCoelho-dev/header-checker) — **Verificador de cabeçalhos de segurança HTTP.** Problema: sites sem cabeçalhos de segurança ficam expostos a XSS, clickjacking e downgrade. Solução: verifica 6 cabeçalhos, classifica a severidade da ausência, valida os valores e exporta o resultado em JSON.
+- [vt-hash-scanner](https://github.com/BrunoCoelho-dev/vt-hash-scanner) — **Scanner de hash com VirusTotal.** Problema: verificar se um arquivo já foi sinalizado como malicioso. Solução: consulta o hash SHA-256 na API do VirusTotal sem enviar o arquivo.
+- [labs-pratica](https://github.com/BrunoCoelho-dev/labs-pratica) — **Relatórios de laboratórios de pentest** (DVWA, Active Directory e outros exercícios práticos), com evidências e análise.
+
+---
+
+## 📜 Certificações
+
+- Jr Penetration Tester — TryHackMe
+- Web Application Pentesting — TryHackMe
+- Web Application Red Teaming — TryHackMe
+- Técnico em Redes — Cisco
+- Gerenciamento de Ameaças Cibernéticas — Cisco
+- Introdução à Cibersegurança — Cisco
+
+---
+
+## 📊 GitHub
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=BrunoCoelho-dev&show_icons=true&theme=dark)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=BrunoCoelho-dev&layout=compact&theme=dark)
+
+---
+
+## 📫 Contato
+
+- LinkedIn: https://www.linkedin.com/in/brunocoelhomoraes/
+- Instagram: https://www.instagram.com/brunocoelhomoraes/
+- Email: bcoelhomoraes29@gmail.com
+
+---
+
+⭐ Sempre aprendendo, praticando e desenvolvendo novos projetos de Cyber Security.
