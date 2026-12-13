@@ -1,50 +1,51 @@
-# 👋 Olá, eu sou Bruno Coelho
+# HashCheck v1 — como rodar
 
-## 🔐 Cyber Security | Pentest | Linux | Python | C
+## O que é
+Primeira versão do app HashCheck, em Python. Calcula o hash de um arquivo, mostra na tela, consulta o VirusTotal (se tiver chave) e salva o histórico.
 
-Sou estudante de Segurança da Informação e apaixonado por Cyber Security. Atualmente desenvolvo projetos práticos focados em Pentest, Linux, Redes e Programação para construir um portfólio sólido.
+## Arquivos
+- `hashcheck.py` — o programa
+- `historico.json` — criado sozinho na primeira verificação
 
----
+## Como rodar
+```bash
+cd app-hashcheck
+python3 hashcheck.py arquivo.pdf
+```
 
-## 🎯 Atualmente estudando
+Só o hash, sem consultar o VirusTotal:
+```bash
+python3 hashcheck.py arquivo.pdf
+```
 
-- Pentest
-- Linux Internals
-- Binary Exploitation
-- Buffer Overflow
-- Redes de Computadores
-- Active Directory
-- Python para Segurança
+Com consulta no VirusTotal:
+```bash
+export VT_API_KEY="sua_chave_aqui"
+python3 hashcheck.py arquivo.pdf --virustotal
+```
 
----
+Ver o histórico:
+```bash
+python3 hashcheck.py --historico
+```
 
-## 🛠 Tecnologias
+## Precisa instalar algo?
+Só para a consulta no VirusTotal:
+```bash
+pip install requests
+```
+O cálculo do hash usa só a biblioteca padrão do Python (`hashlib`).
 
-- Python
-- C
-- Linux
-- Bash
-- Git
-- Nmap
-- Wireshark
-- GDB
-- Pwndbg
+## Teste seguro
+Teste com um arquivo comum, como um PDF ou uma foto. Não teste com malware real.
 
----
+## O que vem depois (versão 2)
+- Interface com botões (em vez de linha de comando)
+- Verificar vários arquivos de uma pasta de uma vez
+- Exportar o relatório
 
-## 📌 Projetos em destaque
-
-- [labs-pratica](https://github.com/BrunoCoelho-dev/labs-pratica) — Relatórios de laboratórios de pentest (DVWA, Active Directory e outros exercícios práticos)
-- [vt-hash-scanner](https://github.com/BrunoCoelho-dev/vt-hash-scanner)
-- [header-checker](https://github.com/BrunoCoelho-dev/header-checker)
-
----
-
-## 📫 Contato
-
-- LinkedIn: https://www.linkedin.com/in/brunocoelhomoraes/
-- Email: *(adicione seu email profissional)*
-
----
-
-⭐ Sempre aprendendo, praticando e desenvolvendo novos projetos de Cyber Security.
+## Conceitos de lógica usados aqui
+- Funções: `calcular_hashes`, `consultar_virustotal`, `salvar_historico`
+- Condição: `if/elif/else` para decidir o status (limpo / suspeito / malicioso)
+- Repetição: `while True` lendo o arquivo em blocos de 64 KB
+- Arquivo JSON para guardar o histórico
